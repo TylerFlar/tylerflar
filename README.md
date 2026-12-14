@@ -2,13 +2,13 @@
 
 I build software for robots and for training AI agents. At UC San Diego I worked on [robotic endoscope navigation](https://tylerflar.com/projects/endoscopic-navigation/) and led [drone wildlife tracking](https://tylerflar.com/projects/radio-telemetry-tracker/). I've interned at Brightree, Leidos and Cubic.
 
-I maintain [Jackdaw](https://tylerflar.com/projects/jackdaw/), a reinforcement learning simulator, and run [Lycanworks](https://lycanworks.com), a 3D avatar studio. I finish my CS master's at UC San Diego in March 2027.
+I maintain [Jackdaw](https://tylerflar.com/projects/jackdaw/), a Balatro simulator for reinforcement learning, and run [Lycanworks](https://lycanworks.com), a 3D avatar studio. I finish my CS master's at UCSD in March 2027.
 
 ## Featured projects
 
 ### [Jackdaw](https://tylerflar.com/projects/jackdaw/)
 
-I ported my Balatro simulator from Python to Rust. On one CPU core, the training environment went from 5,400 to 180,000 steps per second.
+I ported my Balatro simulator to Rust. It replayed 21.3 million moves from Jackdaw Arena and matched all 196,996 final states.
 
 ### [FPGA Signal Processing](https://tylerflar.com/projects/fpga-dsp/)
 
